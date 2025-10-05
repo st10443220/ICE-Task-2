@@ -1,0 +1,31 @@
+﻿@model ICE_Task_2.Models.ProductEntity
+
+<h2>Create Product</h2>
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label>Partition Key</label>
+        <input asp-for="PartitionKey" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Row Key</label>
+        <input asp-for="RowKey" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Name</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Quantity</label>
+        <input asp-for="Quantity" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Price</label>
+        <input asp-for="Price" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label>Clearance</label>
+        <input asp-for="Clearance" type="checkbox" />
+    </div>
+    <button type="submit" class="btn btn-primary">Create</button>
+</form>
